@@ -1,0 +1,45 @@
+body
+{
+    background-color: rgba(79, 218, 218, 0.596);
+
+    background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgMvNf0AYNkOhifgdjSXF-PYYoa2zFd_ju5A&s");
+    background-repeat: no-repeat;
+    background-position: right top;
+
+    background-attachment:fixed;
+}
+
+#demo1
+{
+    width: 500px;
+    height: 400px;
+    background: linear-gradient(to top right, rgb(224, 206, 39),rgb(78, 119, 230),rgb(58, 160, 28));
+}
+
+#demo2 {
+    width: 500px;
+    height: 400px;
+    background: radial-gradient(rgb(231, 217, 87) 30%, rgb(214, 92, 163) , rgb(40, 43, 180));
+}
+
+.ball{
+    width: 100px;
+    height: 100px;
+    background-color: blueviolet;
+    border-radius: 50%;
+    position: relative;
+    animation: example 3s infinite;
+}
+
+/* @keyframes bounce {
+    0% {top: 0px;}
+    50% {top: 150px;}
+    100% {top: 0px;}
+} */
+
+@keyframes example{
+    0% {background-color: blue;}
+    25% {background-color: rgb(192, 36, 36);}
+    50% {background-color: rgb(49, 204, 35);}
+    100% {background-color: rgb(0, 183, 255);}
+}
